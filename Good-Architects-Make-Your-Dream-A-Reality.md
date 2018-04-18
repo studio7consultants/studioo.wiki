@@ -1,0 +1,13 @@
+Good architects possess creativity in their genes. Along with this inherent skill, qualification is also must to become an architect. Excellent buildings were not constructed in over-night. It is a hard work of architects along with civil engineers. It is an excellent proof that how architecture influences a single person thinking about a certain culture. Architecture has been around for many years, and they were leaving behind spectacular creations like Taj Mahal in India, pyramids in Egypt and Leaning Tower of Pisa. Planning, designing and ensuring the construction is the Lifecycle of an Architect's job. Each of this process was found to be more stressful and difficult. 
+![](http://www.studio7india.com/wp-content/uploads/2017/10/Conference-Room-1-1.jpg)
+	
+Architects should have relevant knowledge on safety and the surroundings where the structure would be built. For becoming professional architects, it would take nearly six years of time. Each has to undergo internship training to enhance their knowledge in architect field. Once the individual has completed the internships, they have to get the licenses that he or she may want to become an architect in specific countries. Education will teach you the theory behind the architecture, and it will help you to test your abilities in the profession as you need to create, designs, models which have to be given to the potential clients. To become an architect, they have to complete the bachelor degree on architects followed by master's degrees in this field.
+
+
+**Multitasking activities**
+
+Some of the [architects in chennai](http://www.studio7india.com/) are not only designing and building new residential and office projects but also, they are dealing with work related to renovating old buildings, interior designs and modernizing the traditional old work. Many of us have great ideas for our space, but we don't know how to get that executed in our project. But, we have some best architects in all places and these professionals can help in bringing live the best ideas and that too at the most competitive rate. The choice of material, texture, designs, etc. is very important, and the best way to handle this is by handling the project to a well renowned and experienced architect in your area. 
+
+Architects are ones whose work speaks louder than words. People in this field with a great experience are experts and know well to utilize resources and bring dreams to reality. It is a challenging task to merge the technicalities while keeping in mind the heritage of our country. But one should be careful while choosing the right architect for their project and make the best choice to get beautiful and long lasting results for their work. 
+
+
